@@ -1,0 +1,19 @@
+{
+  "name": "ProcMo.Tests",
+  "references": [
+    "ProcMo.Runtime",
+    "com.unity.test-framework",
+    "nunit.framework",
+    "UnityEngine.TestRunner"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "testable": true
+}
